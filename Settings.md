@@ -1,3 +1,4 @@
+![settings](https://github.com/user-attachments/assets/3f6b612c-6e06-44bf-910c-8e57b264ed0b)
 # Settings
 ## Battery Information
 1. **Battery Level**: Displays the current battery level.
