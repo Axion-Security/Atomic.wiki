@@ -9,7 +9,7 @@ Welcome to the official documentation for **Quantum Security Firmware**, a cutti
 
 ### **✨ Features:**
 
-- **Quantum Physics-Inspired **: Drawing from quantum physics, where multiple possibilities exist at once, this firmware applies that concept to enhance security operations.
+- **Quantum Physics-Inspired**: Drawing from quantum physics, where multiple possibilities exist at once, this firmware applies that concept to enhance security operations.
 - **M5Stack Cplus Optimized**: Fully optimized for the M5Stack Cplus hardware, providing seamless integration and performance.
 - **Advanced Pentesting Capabilities**: Equipped with powerful tools for a wide range of pentesting tasks.
 - **Customizable and Extensible**: Modify and extend the firmware to suit your specific needs and use cases.
