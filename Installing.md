@@ -1,4 +1,4 @@
-![install](https://github.com/user-attachments/assets/d6f862e9-5162-4962-905f-5e0290a5700b)
+![image](https://github.com/user-attachments/assets/a5e9a421-fc07-4ce2-87e4-653df89516c6)
 
 ### Steps to Flash Your Device
 
