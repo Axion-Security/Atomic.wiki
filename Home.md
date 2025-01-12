@@ -1,5 +1,4 @@
-
-![banner](https://github.com/user-attachments/assets/b4012fd9-a02e-4958-82e7-cfeaf16ed374)
+![banner](https://github.com/user-attachments/assets/c47e75c3-d21b-4883-bef0-2b62deddc638)
 
 ## **⚛️ Quantum-Inspired Firmware: Revolutionizing Security at the Atomic Level**
 
